@@ -20,5 +20,12 @@ return {
       typescript = { "prettierd", "prettier", stop_after_first = true },
       cfg = { "shfmt" },
     },
+
+      formatters = {
+            shfmt = {
+                prepend_args = { "-ln", "bash", "-i", "4", "-ci" },
+            },
+        },
   },
 }
+
