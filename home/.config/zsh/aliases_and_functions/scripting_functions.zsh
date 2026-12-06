@@ -9,3 +9,6 @@ function script_format_and_check() {
   # echo -e "checking ${@}"
   ./style-checker "${@}"
 }
+
+alias shf="shfmt -s -ci"
+alias shfw="shfmt -s -ci -w"

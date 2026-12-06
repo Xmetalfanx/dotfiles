@@ -38,5 +38,3 @@ alias weather="curl wttr.in"                 # Show local weather
 
 alias omp="oh-my-posh"
 
-alias shf="shfmt -s -ci"
-alias shfw="shfmt -s -ci -w"
