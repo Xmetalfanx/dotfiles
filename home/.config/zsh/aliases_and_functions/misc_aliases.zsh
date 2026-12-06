@@ -27,10 +27,6 @@ alias zshreset="source ~/.zshrc"
 alias fp='fzf --layout reverse --preview "bat --color=always {}"'
 alias fzf='fzf --layout reverse'
 
-# for files command
-alias file_mt="file --mime-type"
-alias file_short="file -b"
-alias file_mts="file --mime-type -b"
 
 ##############################################
 # misc function

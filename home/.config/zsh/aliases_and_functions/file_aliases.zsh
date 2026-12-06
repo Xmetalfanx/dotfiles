@@ -6,3 +6,8 @@ file_details() {
     file -ib "$1"
     filemt "$1"
 }
+
+# for files command
+alias file_mt="file --mime-type"
+alias file_short="file -b"
+alias file_mts="file --mime-type -b"
