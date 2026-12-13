@@ -38,3 +38,7 @@ alias weather="curl wttr.in"                 # Show local weather
 
 alias omp="oh-my-posh"
 
+# fix for KB-not working 
+alias kbfix="ibus start"
+
+
