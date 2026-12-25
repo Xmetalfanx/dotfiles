@@ -1,10 +1,10 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
 format = """
-[ ](fg:neon_green)\
-[ >](bg:bg_dark fg:neon_green)\
+[ ](fg:teal)\
+[ >](bg:bg_dark fg:teal)\
 $directory\
-[](bg:bg_dark fg:neon_green)\
+[](bg:bg_dark fg:teal)\
 $git_branch\
 $git_status\
 $line_break\
@@ -56,7 +56,7 @@ truncation_symbol = "…/"
 [git_branch]
 symbol = ""
 style = "bg:blue_dim fg:white"
-format = '[[ $symbol $branch ](fg:white bg:green)]($style)'
+format = '[[ $symbol $branch ](fg:white bg:teal)]($style)'
 
 [git_status]
 style = "bg:bg_dark"
@@ -67,30 +67,30 @@ disabled = true
 
 
 [palettes.mycolors]
-bg_dark         = "#333333"
-grey            = "#4c4f69"
-green           = "#40a02b"
-neon_green      = "#12BB02"
-blue_dark       = "#1144AB"
-blue_darker     = "#1C3A5E"
-blue_light      = "#8DFBD2"
-teal            = "#179299"
-sky             = "#04a5e5"
-sapphire        = "#209fb5"
-off_white       = "#E4E4E4"
-white           = "#FFFFFF"
-red             = "#d20f39"
-orange          = "#fe640b"
-orange_yellow   = "#df8e1d"
-yellow          = "#FFEA00"
+bg_dark = "#333333"
+grey = "#4c4f69"
+green = "#40a02b"
+neon_green = "#12BB02"
+blue_dark = "#1144AB"
+blue_darker = "#1C3A5E"
+blue_light = "#8DFBD2"
+teal = "#179299"
+sky = "#04a5e5"
+sapphire = "#209fb5"
+off_white = "#E4E4E4"
+white = "#FFFFFF"
+red = "#d20f39"
+orange = "#fe640b"
+orange_yellow = "#df8e1d"
+yellow = "#FFEA00"
 
 
 [profiles]
-transient="""
+transient = """
 $character\
 """
 
-rtransient="""
+rtransient = """
 $status\
 $cmd_duration\
 $time\
