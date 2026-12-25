@@ -26,7 +26,7 @@ unset_temp_variables() {
 }
 
 validate_and_load_config_file() {
-  
+
   full_config_filepath="${zsh_config_dir}/${config_basename}.configs"
 
   if [ -f "${full_config_filepath}" ]; then
@@ -42,6 +42,10 @@ validate_and_load_config_file() {
 }
 
 # function to load custom config files
+# NOTE TO SELF; THESE ARE NOT the config files going to
+# "/home/$USER/" for atuin, or for the rest, "/home/$USER/.config"
+# these are configs that would be in .zshrc .. 
+# moved to clean things up
 load_configs() {
 
   pretty_name=$1
