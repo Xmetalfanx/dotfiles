@@ -1,8 +1,5 @@
 
 
-
-
-
 # abogen
 alias abogen="pyenv activate abogen-env && abogen-cli"
 
@@ -39,6 +36,6 @@ alias weather="curl wttr.in"                 # Show local weather
 alias omp="oh-my-posh"
 
 # fix for KB-not working 
-alias kbfix="ibus start"
+alias kbfix="ibus start &"
 
 
