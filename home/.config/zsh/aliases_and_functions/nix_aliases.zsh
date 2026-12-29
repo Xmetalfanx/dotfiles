@@ -3,20 +3,34 @@ nix_search() {
 }
 
 nix_add() {
-    nix profile add "nixpkgs#$1" --impure
+    if [[ -z "$1" ]]; then
+        echo "Usage: nix_add <package>"
+        return 1
+    fi
+
+    NIXPKGS_ALLOW_UNFREE=1 nix profile add "nixpkgs#$1" --impure
 }
 
 nix_upgrade_package() {
-	echo "this is supposed to be used with a package name after"
-    nix profile upgrade "$1"
+    if [[ -z "$1" ]]; then
+        echo "Usage: nix_upgrade_package <package>"
+        return 1
+    fi
+
+    NIXPKGS_ALLOW_UNFREE=1 nix profile upgrade "$1" --impure
 }
 
 nix_upgrade_all() {
-	nix profile upgrade --all
+    NIXPKGS_ALLOW_UNFREE=1 nix profile upgrade --all --impure
 }
 
 nix_remove() {
-    nix profile remove "$1"
+  if [[ -z "$1" ]]; then
+      echo "Usage: nix_remove <package>"
+      return 1
+  fi
+
+  nix profile remove "$1"
 }
 
 nix_list() {
