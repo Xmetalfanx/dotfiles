@@ -47,7 +47,7 @@ nix_gc_aggressive() {
 	read -r -p "Are you sure you want to continue? (y/N): " answer
 
 	case "$answer" in
-		[yY]|[yY][eE][sS])
+		[yY])
 			nix-collect-garbage -d
 			;;
 		*)
