@@ -8,6 +8,9 @@ function load_bash_history_configs() {
 }
 
 function loading_bash_customization_configs() {
+  load_configs "Intelli-shell" "intelli_shell"
+  load_configs "Zoxide" "zoxide"
+
   # customize prompt
   echo -e "\nLoading configs that customize the prompt"
   # load_configs "Oh My Posh" "ohmyposh"
@@ -38,7 +41,6 @@ function loading_pm_or_dev_configs() {
   load_configs "Vite" "vite"
 }
 
-
 . $HOME/dotfiles/home/.zsh_dotfiles_configs
 
 declare_variables
@@ -55,12 +57,6 @@ load_bash_history_configs
 loading_various_configs
 
 # load_configs "Halloy" "halloy"
-
-load_configs "Intelli-shell" "intelli_shell"
-
-load_configs "Zoxide" "zoxide"
-
-
 
 loading_pm_or_dev_configs
 
